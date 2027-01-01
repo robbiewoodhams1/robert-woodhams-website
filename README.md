@@ -8,13 +8,13 @@ Use Node.js 24 and npm. Run `npm ci --legacy-peer-deps` to match the lockfile (t
 
 For private previews, stop the usual dev server and run
 `PREVIEW_DRAFTS=1 npm run dev -- --hostname 127.0.0.1`.
-Open the relevant collection. Drafts are marked and searchable there. Home selections, RSS and the sitemap always use published work only. Restart the server after adding files if the route list is stale.
+Open the relevant collection. Drafts are marked and searchable there. The XML feed always includes published essays only. Restart the server after adding files if the route list is stale.
 
 Edit `content/site.json` for the introduction, biography, archive descriptions and optional HTTPS link to Woodhams Software. The North Downs illustration is AI-generated. Fonts are served locally from Fontsource.
 
 ## Local examples
 
-Normal development shows files marked `status: example` in the collections, homepage and RSS feed. These samples illustrate formatting and fictional reading records. Production always excludes them. Run `SHOW_EXAMPLES=0 npm run dev` to see only real content, or put `SHOW_EXAMPLES=0` in .env.local and restart. To remove the samples permanently, delete only the example-*.md files under content.
+Normal development shows files marked `status: example` in the collections, homepage and RSS guide. These samples illustrate formatting and fictional reading records. Production always excludes them. Run `SHOW_EXAMPLES=0 npm run dev` to see only real content, or put `SHOW_EXAMPLES=0` in .env.local and restart. To remove the samples permanently, delete only the example-*.md files under content.
 
 ## Publishing
 

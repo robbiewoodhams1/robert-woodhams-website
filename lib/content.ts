@@ -30,7 +30,12 @@ export function metadata(
       description,
       url,
       siteName: site.name,
-      images: [cover || "/images/downs.png"],
+      images: [
+        cover ||
+          (url === "/essays" || url === "/rss"
+            ? "/feed-icon.png"
+            : "/images/downs.png"),
+      ],
     },
   };
 }

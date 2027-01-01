@@ -8,14 +8,18 @@ function escapeXml(s: string) {
     .replaceAll(">", "&gt;");
 }
 export function GET() {
+  const title = escapeXml(site.name) + " — Essays";
+  const link = escapeXml(absolute("/essays"));
+  const icon = escapeXml(absolute("/feed-icon.png"));
   const items = entries("essays", false)
+    .filter((e) => e.status === "published")
     .map(
       (e) =>
-        `<item><title>${e.status === "example" ? "[Example] " : ""}${escapeXml(e.title)}</title><link>${absolute(e.url)}</link><guid>${absolute(e.url)}</guid><description>${escapeXml(e.description || e.subtitle || "")}</description><pubDate>${new Date(e.date!).toUTCString()}</pubDate></item>`,
+        `<item><title>${escapeXml(e.title)}</title><link>${absolute(e.url)}</link><guid>${absolute(e.url)}</guid><description>${escapeXml(e.description || e.subtitle || "")}</description><pubDate>${new Date(e.date!).toUTCString()}</pubDate></item>`,
     )
     .join("");
   return new Response(
-    `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${escapeXml(site.name)} — Essays</title><link>${absolute("/essays")}</link><description>${escapeXml(site.sections.essays)}</description>${items}</channel></rss>`,
+    `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${title}</title><link>${link}</link><image><url>${icon}</url><title>${title}</title><link>${link}</link><width>144</width><height>144</height></image><description>${escapeXml(site.sections.essays)}</description>${items}</channel></rss>`,
     { headers: { "Content-Type": "application/rss+xml; charset=utf-8" } },
   );
 }

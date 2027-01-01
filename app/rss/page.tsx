@@ -29,7 +29,9 @@ export default function Subscribe() {
         {feed.some((e) => e.status === "example") && (
           <section>
             <h2>Inside an RSS reader</h2>
-            <small>Local preview · Sample entries</small>
+            <small>
+              Local preview · These examples are excluded from the XML feed.
+            </small>
             {feed
               .filter((e) => e.status === "example")
               .slice(0, 2)
@@ -42,7 +44,7 @@ export default function Subscribe() {
               ))}
           </section>
         )}
-        {!feed.length && (
+        {!feed.some((e) => e.status === "published") && (
           <p className="note">
             You can subscribe now. The feed will be empty until the first essay
             is published.
