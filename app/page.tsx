@@ -7,7 +7,7 @@ import {
   LibraryBig,
   Compass,
 } from "lucide-react";
-import downs from "@/public/images/downs.png";
+import picture from "@/public/images/wanderer-above-the-sea.jpeg";
 import site from "@/content/site.json";
 import { entries, label, metadata as meta, sections } from "@/lib/content";
 import { Row } from "./row";
@@ -30,12 +30,19 @@ export default function Home() {
             More about me <ArrowRight />
           </Link>
         </div>
-        <Image
-          src={downs}
-          alt="Engraving-style view of a chalk path through the rolling North Downs"
-          preload
-          sizes="(max-width: 760px) 95vw, 600px"
-        />
+        <figure>
+          <Image
+            src={picture}
+            alt="A man with a walking stick stands on a rocky summit, looking across mist-covered peaks."
+            preload
+            sizes="(max-width: 760px) min(64vw, 250px), min(28vw, 300px)"
+          />
+          <figcaption>
+            <cite>Wanderer Above the Sea of Fog</cite>
+            <br />
+            Caspar David Friedrich, 1817
+          </figcaption>
+        </figure>
       </section>
       <h2 className="divider">The Archive</h2>
       <div className="collections">

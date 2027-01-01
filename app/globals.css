@@ -160,14 +160,18 @@ h1 {
   max-width: 455px;
   color: color-mix(in srgb, var(--ink) 85%, var(--paper));
 }
-.hero img {
-  mix-blend-mode: multiply;
-  filter: sepia(0.2) contrast(1.1) brightness(1.045);
-  width: 100%;
+.hero figure {
+  width: min(28vw, 300px);
+  margin: 0 auto;
+  text-align: center;
 }
-[data-theme="dark"] .hero img {
-  filter: invert(1) sepia(0.3);
-  mix-blend-mode: screen;
+.hero figcaption {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.hero cite {
+  font: italic 18px/1.4 var(--display);
+  color: var(--ink);
 }
 .more {
   display: inline-flex;
@@ -511,8 +515,8 @@ main > section:not(:first-child) {
     font-size: clamp(36px, 10.8vw, 56px);
     margin-bottom: 16px;
   }
-  .hero img {
-    max-width: 460px;
+  .hero figure {
+    width: min(64vw, 250px);
   }
   .more {
     margin-top: 20px;
