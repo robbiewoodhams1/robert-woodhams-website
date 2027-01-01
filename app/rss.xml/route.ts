@@ -8,7 +8,7 @@ function escapeXml(s: string) {
     .replaceAll(">", "&gt;");
 }
 export function GET() {
-  const title = escapeXml(site.name) + " — Essays";
+  const title = escapeXml(site.name);
   const link = escapeXml(absolute("/essays"));
   const icon = escapeXml(absolute("/feed-icon.png"));
   const items = entries("essays", false)

@@ -2,14 +2,14 @@
   "name": "Robert Woodhams",
   "intro": "A personal collection of essays, literature and projects exploring philosophy, history, psychology and the arts.",
   "bio": [
-    "Robert Woodhams is a computer science graduate, software developer and aspiring entrepreneur. His interests range from classical civilisation and Stoic philosophy to human consciousness and psychology.",
-    "His creative interests include poetry, literature, oration and artistic craftsmanship. He also takes an interest in artificial intelligence, physical development and martial arts.",
-    "This archive brings together his writing, reading and independent projects."
+    "My name is Robert Woodhams, and just like you reading this (unless you're an AI agent which is, in itself, debatable) I am alive.",
+    "I’m not really too sure why or what it means. Perhaps it’s nothing, perhaps it’s everything. Regardless, I have a deep curiosity about a wide range of topics such as philosophy, the arts, history and technology just to name a few. This website is a personal project of mine to fulfil these desires, to create something meaningful, and to enjoy the fleeting time I have alive.",
+    "There won’t be any AI used in the writings of these posts, as that would defeat the purpose of this project entirely. I will, however, use AI to aid in research and the creation of software. In any case, if somehow you manage to find this website among the billions on the internet, I hope you enjoy reading from my perspective and the magic that we call life. "
   ],
   "softwareUrl": "",
   "sections": {
     "essays": "Investigations into philosophy, history, human nature and society.",
-    "literature": "Poetry, short stories, prose and literary fragments.",
+    "literature": "Original poetry, short stories, prose and literary fragments.",
     "library": "A record of books read, in progress and yet to be opened.",
     "projects": "Work in software, entrepreneurship, research and the arts."
   }
