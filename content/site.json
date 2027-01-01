@@ -1,0 +1,16 @@
+{
+  "name": "Robert Woodhams",
+  "intro": "A personal collection of essays, literature and projects exploring philosophy, history, psychology and the arts.",
+  "bio": [
+    "Robert Woodhams is a computer science graduate, software developer and aspiring entrepreneur. His interests range from classical civilisation and Stoic philosophy to human consciousness and psychology.",
+    "His creative interests include poetry, literature, oration and artistic craftsmanship. He also takes an interest in artificial intelligence, physical development and martial arts.",
+    "This archive brings together his writing, reading and independent projects."
+  ],
+  "softwareUrl": "",
+  "sections": {
+    "essays": "Investigations into philosophy, history, human nature and society.",
+    "literature": "Poetry, short stories, prose and literary fragments.",
+    "library": "A record of books read, in progress and yet to be opened.",
+    "projects": "Work in software, entrepreneurship, research and the arts."
+  }
+}

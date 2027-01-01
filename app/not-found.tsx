@@ -1,0 +1,12 @@
+import Link from "next/link";
+export default function Missing() {
+  return (
+    <article>
+      <small>404</small>
+      <h1>Page not found</h1>
+      <Link className="more" href="/">
+        Return home →
+      </Link>
+    </article>
+  );
+}
